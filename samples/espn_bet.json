@@ -1,0 +1,992 @@
+[
+  {
+    "category": "LEADING OFF",
+    "dish_name": "JUMBO GERMAN PRETZEL",
+    "price": {
+      "amount": 16.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "caramelized onion dip, queso blanco, house-made honey mustard",
+    "dish_id": "item-001"
+  },
+  {
+    "category": "LEADING OFF",
+    "dish_name": "CHEESE WEDGES",
+    "price": {
+      "amount": 14.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "marinara sauce",
+    "dish_id": "item-002"
+  },
+  {
+    "category": "LEADING OFF",
+    "dish_name": "PORK NACHOS",
+    "price": {
+      "amount": 20.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "pulled pork, chorizo, hot corn dip, pickled red onions, queso blanco, cilantro, avocado",
+    "dish_id": "item-003"
+  },
+  {
+    "category": "LEADING OFF",
+    "dish_name": "“ALL IN” SIDEWINDERS",
+    "price": {
+      "amount": 16.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "sidewinder fries, pulled pork, bbq sauce, queso blanco, chopped bacon, jalapeños, pickled red onions, sour cream, green onions",
+    "dish_id": "item-004"
+  },
+  {
+    "category": "LEADING OFF",
+    "dish_name": "SWEET CHILI BRUSSELS SPROUTS",
+    "price": {
+      "amount": 12.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "fpo description, fpo description, fpo description",
+    "dish_id": "item-005"
+  },
+  {
+    "category": "SLIDER TOWERS",
+    "dish_name": "HOT DOG TOWER",
+    "price": {
+      "amount": 18.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "four mini hotdogs with chicago sauce",
+    "dish_id": "item-006"
+  },
+  {
+    "category": "SLIDER TOWERS",
+    "dish_name": "NASHVILLE CHICKEN SLIDERS",
+    "price": {
+      "amount": 18.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "lettuce, coleslaw, pickles, biscuit",
+    "dish_id": "item-007"
+  },
+  {
+    "category": "SLIDER TOWERS",
+    "dish_name": "DOUBLE-FRIED CHICKEN SLIDERS",
+    "price": {
+      "amount": 18.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "korean bbq sauce & coleslaw",
+    "dish_id": "item-008"
+  },
+  {
+    "category": "SLIDER TOWERS",
+    "dish_name": "BIG EASY SLIDERS",
+    "price": {
+      "amount": 18.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "jumbo shrimp, lettuce, spicy remoulade, tomato",
+    "dish_id": "item-009"
+  },
+  {
+    "category": "SLIDER TOWERS",
+    "dish_name": "SUGAR WAFFLE SLIDERS",
+    "price": {
+      "amount": 18.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "pulled pork, cheddar, smoky bbq sauce, crispy onions",
+    "dish_id": "item-010"
+  },
+  {
+    "category": "AIN’T NO THING BUT A CHICKEN... - JUMBO CHICKEN WINGS",
+    "dish_name": "6 WINGS",
+    "price": {
+      "amount": 12.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-011"
+  },
+  {
+    "category": "AIN’T NO THING BUT A CHICKEN... - JUMBO CHICKEN WINGS",
+    "dish_name": "12 WINGS",
+    "price": {
+      "amount": 19.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-012"
+  },
+  {
+    "category": "AIN’T NO THING BUT A CHICKEN... - JUMBO CHICKEN WINGS",
+    "dish_name": "18 WINGS",
+    "price": {
+      "amount": 25.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-013"
+  },
+  {
+    "category": "AIN’T NO THING BUT A CHICKEN... - BREADED CHICKEN TENDERS",
+    "dish_name": "3 WINGS",
+    "price": {
+      "amount": 12.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-014"
+  },
+  {
+    "category": "AIN’T NO THING BUT A CHICKEN... - BREADED CHICKEN TENDERS",
+    "dish_name": "6 WINGS",
+    "price": {
+      "amount": 22.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-015"
+  },
+  {
+    "category": "FLIGHTS",
+    "dish_name": "4 WINGS & 4 SAUCES",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-016"
+  },
+  {
+    "category": "FLIGHTS",
+    "dish_name": "8 WINGS & 8 SAUCES",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-017"
+  },
+  {
+    "category": "SALADS & SOUP",
+    "dish_name": "CHOPPED SALAD",
+    "price": {
+      "amount": 14.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "romaine lettuce, roasted chicken, avocado, tomatoes, cabbage, bacon, scallions, corn, tortilla chips, citrus vinaigrette",
+    "dish_id": "item-018"
+  },
+  {
+    "category": "SALADS & SOUP",
+    "dish_name": "HOUSE SALAD",
+    "price": {
+      "amount": 12.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "iceberg lettuce, diced tomatoes, cucumbers, fried onion strings, shredded cheese",
+    "dish_id": "item-019"
+  },
+  {
+    "category": "SALADS & SOUP",
+    "dish_name": "SOUP OF THE DAY",
+    "price": {
+      "amount": 6.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "ask your server about our soup of the day",
+    "dish_id": "item-020"
+  },
+  {
+    "category": "HANDHELDS",
+    "dish_name": "CRISPY CHICKEN",
+    "price": {
+      "amount": 17.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "lettuce, tomato, pickles, onion, brioche",
+    "dish_id": "item-021"
+  },
+  {
+    "category": "HANDHELDS",
+    "dish_name": "CUBAN ROLL",
+    "price": {
+      "amount": 18.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "pulled pork, black forest ham, swiss, pickles, yellow mustard, hoagie",
+    "dish_id": "item-022"
+  },
+  {
+    "category": "HANDHELDS",
+    "dish_name": "BLACKENED CHICKEN",
+    "price": {
+      "amount": 17.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "bacon onion jam, pepperjack, lettuce, tomato, pickle, spicy mayo, brioche bun",
+    "dish_id": "item-023"
+  },
+  {
+    "category": "BURGERS",
+    "dish_name": "ALL AMERICAN BURGER",
+    "price": {
+      "amount": 17.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "7 oz. steakburger, choice of cheese, lettuce, tomato, onion, pickles, brioche bun",
+    "dish_id": "item-024"
+  },
+  {
+    "category": "BURGERS",
+    "dish_name": "BBQ BACON BURGER",
+    "price": {
+      "amount": 19.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "7 oz. steakburger, rootbeer bbq sauce, smoked bacon, cheddar, onion strings, brioche bun",
+    "dish_id": "item-025"
+  },
+  {
+    "category": "BURGERS",
+    "dish_name": "CHICAGO DOG BURGER",
+    "price": {
+      "amount": 19.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "7 oz. steakburger, grilled hot dog, chicago sauce, american, grilled onions, brioche bun",
+    "dish_id": "item-026"
+  },
+  {
+    "category": "MAIN EVENT",
+    "dish_name": "CLASSIC FISH & CHIPS",
+    "price": {
+      "amount": 20.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "atlantic cod, sidewinders, coleslaw, tartar sauce",
+    "dish_id": "item-027"
+  },
+  {
+    "category": "MAIN EVENT",
+    "dish_name": "STEAK FRITES",
+    "price": {
+      "amount": 32.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "10 oz. sirloin filet, garlic fries, herbed butter",
+    "dish_id": "item-028"
+  },
+  {
+    "category": "MAIN EVENT",
+    "dish_name": "MAC DINNER “ORIGINAL” MAC",
+    "price": {
+      "amount": 18.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "our famous house mac & cheese",
+    "dish_id": "item-029"
+  },
+  {
+    "category": "MAIN EVENT",
+    "dish_name": "LOADED MAC",
+    "price": {
+      "amount": 22.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "chopped bacon, green onions, sour cream, cheddar jack, crispy potatoes",
+    "dish_id": "item-030"
+  },
+  {
+    "category": "MAIN EVENT",
+    "dish_name": "NASHVILLE MAC",
+    "price": {
+      "amount": 23.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "crispy chicken, nashville hot sauce, sour cream",
+    "dish_id": "item-031"
+  },
+  {
+    "category": "MAIN EVENT",
+    "dish_name": "SMOKED MAC",
+    "price": {
+      "amount": 23.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "smoked pulled pork, fried onions, bbq sauce",
+    "dish_id": "item-032"
+  },
+  {
+    "category": "SIDES",
+    "dish_name": "SIDEWINDER FRIES",
+    "price": {
+      "amount": 8.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-033"
+  },
+  {
+    "category": "SIDES",
+    "dish_name": "CRISPY BRUSSELS SPROUTS",
+    "price": {
+      "amount": 6.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-034"
+  },
+  {
+    "category": "SIDES",
+    "dish_name": "COLESLAW",
+    "price": {
+      "amount": 4.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-035"
+  },
+  {
+    "category": "SIDES",
+    "dish_name": "ONION PETALS",
+    "price": {
+      "amount": 8.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-036"
+  },
+  {
+    "category": "SIDES",
+    "dish_name": "SWEET POTATO FRIES",
+    "price": {
+      "amount": 7.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-037"
+  },
+  {
+    "category": "SIDES",
+    "dish_name": "SEASONAL VEGETABLE",
+    "price": {
+      "amount": 6.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-038"
+  },
+  {
+    "category": "OVERTIME",
+    "dish_name": "CHURRO DOG",
+    "price": {
+      "amount": 12.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "chocolate long john, churro, vanilla ice cream, whipped cream, caramel & chocolate sauce, nut crunch",
+    "dish_id": "item-039"
+  },
+  {
+    "category": "OVERTIME",
+    "dish_name": "DUBAI TRIFLE",
+    "price": {
+      "amount": 12.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "chocolate brownie, pistachio cream, toasted coconut, chocolate ganache",
+    "dish_id": "item-040"
+  },
+  {
+    "category": "OVERTIME",
+    "dish_name": "NY CHEESECAKE",
+    "price": {
+      "amount": 12.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "mixed berry sauce",
+    "dish_id": "item-041"
+  },
+  {
+    "category": "OVERTIME",
+    "dish_name": "DOUGHNUT HOLES",
+    "price": {
+      "amount": 10.0,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "fried dough filled with mixed berries & chocolate sauce",
+    "dish_id": "item-042"
+  },
+  {
+    "category": "SIGNATURE COCKTAILS",
+    "dish_name": "DILLINOIS",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "miller lite, pickle brine, lime juice, hot sauce",
+    "dish_id": "item-043"
+  },
+  {
+    "category": "SIGNATURE COCKTAILS",
+    "dish_name": "CHI-LADA ROYALE",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "modelo especial, zing zang michelada mix, lime juice, seasoning",
+    "dish_id": "item-044"
+  },
+  {
+    "category": "SIGNATURE COCKTAILS",
+    "dish_name": "BENNY'S BULLSEYE BLOODY",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "new amsterdam heat check vodka, zing zang bloody mary mix, olive brine, lime juice, smoked paprika",
+    "dish_id": "item-045"
+  },
+  {
+    "category": "SIGNATURE COCKTAILS",
+    "dish_name": "WATERMELON SUGAR HIGH",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "patrón reposado tequila, dos hombres mezcal, reàl watermelon puree, fever-tree sparkling pink grapefruit",
+    "dish_id": "item-046"
+  },
+  {
+    "category": "SIGNATURE COCKTAILS",
+    "dish_name": "SIDE BETS FLIGHT BOARD",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "dillinois, beer of choice, pickleback shot, garnished with dill popcorn",
+    "dish_id": "item-047"
+  },
+  {
+    "category": "SIGNATURE COCKTAILS",
+    "dish_name": "CLEAR THE BOARD",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "don julio blanco tequila, cointreau, supasawa, agave syrup, garnished with a jello shot",
+    "dish_id": "item-048"
+  },
+  {
+    "category": "SIGNATURE COCKTAILS",
+    "dish_name": "PEAR PRESSURE",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "grey goose la poire vodka, belle de brillet pear liqueur, rich vanilla syrup, lemon juice, fever-tree ginger beer",
+    "dish_id": "item-049"
+  },
+  {
+    "category": "SIGNATURE COCKTAILS",
+    "dish_name": "MONSTERS OF MIDWAY",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "knob creek rye, maple syrup, lemon juice, egg whites, smoked cinnamon bitters, orange bitters",
+    "dish_id": "item-050"
+  },
+  {
+    "category": "ZERO PROOF",
+    "dish_name": "GOLDEN B-SIDE",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "ritual zero-proof tequila alternative, giffard aperitif, pineapple, reàl mango puree, fever-tree sparkling sicilian lemonade",
+    "dish_id": "item-051"
+  },
+  {
+    "category": "ZERO PROOF",
+    "dish_name": "PEACH 42",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "seedlip grove 42, giffard aperitif, reàl peach puree, lemon, orange blossom water",
+    "dish_id": "item-052"
+  },
+  {
+    "category": "ZERO PROOF",
+    "dish_name": "B&T",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "seedlip 108, reàl blueberry puree, rich vanilla, lemon, fever-tree elderflower tonic water",
+    "dish_id": "item-053"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "MILLER LITE",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-054"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "COORS LIGHT",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-055"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "BUD LIGHT",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-056"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "MICHELOB ULTRA",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-057"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "BLUE MOON BELGIAN WHITE",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-058"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "HEINEKEN ORIGINAL",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-059"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "MODELO ESPECIAL",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-060"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "DOS EQUIS LAGER ESPECIAL",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-061"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "SAMUEL ADAMS BOSTON LAGER",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-062"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "DOGFISH HEAD IPA",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-063"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "STONE IPA",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-064"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "NEW BELGIUM FAT TIRE ALE",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-065"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "PERONI NASTRO AZZURRO",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-066"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "REVOLUTION ANTI-HERO IPA",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-067"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "YUENGLING TRADITIONAL LAGER",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-068"
+  },
+  {
+    "category": "DRAFT BEER",
+    "dish_name": "ANGRY ORCHARD HARD CIDER",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-069"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "MILLER LITE",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-070"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "COORS LIGHT",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-071"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "BUD LIGHT",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-072"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "MICHELOB ULTRA",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-073"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "BLUE MOON BELGIAN WHITE",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-074"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "HEINEKEN 0.0",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-075"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "CORONA EXTRA",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-076"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "SUN CRUISER ICED TEA VODKA",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-077"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "TWISTED TEA HARD ICED TEA",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-078"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "TRULY HARD SELTZER",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-079"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "HIGH NOON VODKA SELTZER",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-080"
+  },
+  {
+    "category": "BOTTLES & CANS",
+    "dish_name": "WHITE CLAW HARD SELTZER",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-081"
+  },
+  {
+    "category": "WINES",
+    "dish_name": "DOMAINE STE. MICHELLE SPARKLING",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-082"
+  },
+  {
+    "category": "WINES",
+    "dish_name": "CHATEAU STE. MICHELLE RIESLING",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-083"
+  },
+  {
+    "category": "WINES",
+    "dish_name": "14 HANDS CHARDONNAY",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-084"
+  },
+  {
+    "category": "WINES",
+    "dish_name": "A TO Z PINOT NOIR",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-085"
+  },
+  {
+    "category": "WINES",
+    "dish_name": "COLUMBIA CREST RED BLEND",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-086"
+  },
+  {
+    "category": "ENERGY",
+    "dish_name": "RED BULL ENERGY DRINK",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-087"
+  },
+  {
+    "category": "ENERGY",
+    "dish_name": "RED BULL SUGARFREE",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-088"
+  },
+  {
+    "category": "ENERGY",
+    "dish_name": "RED BULL RED EDITION (WATERMELON)",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-089"
+  },
+  {
+    "category": "ENERGY",
+    "dish_name": "RED BULL YELLOW EDITION (TROPICAL)",
+    "price": {
+      "amount": null,
+      "currency": "USD",
+      "unit": null
+    },
+    "description": "",
+    "dish_id": "item-090"
+  }
+]
