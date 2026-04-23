@@ -1,5 +1,3 @@
-# emenu
-
 Extract structured menu data from a PDF (or image) using a multimodal LLM. Each page is rendered PNG and sent to the model; results are merged, deduplicated, and written as JSON.
 
 ## Requirements
